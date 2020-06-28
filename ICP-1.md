@@ -15,5 +15,8 @@ With this ICP we had to get familiar with using Arduino. I setup the circuit as 
 
 ![](https://i.imgur.com/PT0Jbmy.png)
 
+## Code for IDE
+![](https://i.imgur.com/YNtcklE.png)
+
 # Conclusion
 From this ICP, I was able to get familiar with the general Arduino interface.
