@@ -21,3 +21,4 @@ Second, we had save the distance log that was being printed on the monitor as a 
 With this ICP we were able to get familiar with ultrasonic Sensors. Ultrasonic sensor have real life application to help detect distance, most famously used in self driving car or even collision detection on other cars.
 
 # Video Link
+https://youtu.be/CuADLW46eDI
