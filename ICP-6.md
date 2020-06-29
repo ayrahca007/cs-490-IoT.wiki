@@ -19,3 +19,6 @@ For this ICP I prepared everything and tried using the app. The app required me 
 
 # Conclusion 
 The circuit build up as well as the app development for the ICP was comparatively easy for the ICP. The bluetooth module when connected to arduino started blinking but I was unable to connect it to the phone.
+
+# Video Link
+https://youtu.be/TrYJ7C-hUGU
