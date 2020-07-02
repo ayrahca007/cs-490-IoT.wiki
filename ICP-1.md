@@ -24,3 +24,6 @@ With this ICP we had to get familiar with using Arduino. I setup the circuit as 
 
 # Conclusion
 From this ICP, I was able to get familiar with the general Arduino interface.
+
+# Video Link
+https://youtu.be/td5FnFUZCZQ
