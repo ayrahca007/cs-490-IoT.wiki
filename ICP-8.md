@@ -13,11 +13,16 @@ The change node allows user to change a message payload or add new properties on
 
 ## HTTP Input Output
 
-## Random Number Generator
-
+## Switch Node
+For the switch node, we made a random number generator in node-red as shown in the lecture. For the random number Generator, we first inserted an inject node which would provide the time stamp. The inject node was then connected to a function node where we wrote a code for random number generation. The function node would then be connected to a switch node which would have 3 options, less than 49, equals to 50 and greater than 50. This would lead to 3 different debug nodes.
+![](https://github.com/ayrahca007/cs-490-IoT/blob/master/Random%20Number%20Generator.PNG)
 
 ## Range Node
+The purpose of the range node is to linearly scale an input value. To demonstrate this, we had had three inject nodes that injected three seperate numeric values. These three inject would be linked to the same range node. The range node would then map the input range from 1 to 10 and to the target range of 0 to 255.
+![](https://github.com/ayrahca007/cs-490-IoT/blob/master/Range%20Node.PNG)
 
 ## RBE Node
+The RBE (Report by exception) node passes data only when it has been changed. This works on both number and string. For the demonstration, we had two inject nodes with different values. Both these inject nodes were then connected to a RBE node. The RBE node had the condition to block the msg.payload unless the value changed. This node was then connected to a debug node to print out the result. With this demonstration, if we injected the same inject node in succession, it would only print out once then block the subsequent injection unless it was changed.
+![](https://github.com/ayrahca007/cs-490-IoT/blob/master/RBE.PNG)
 
 # Conclusion
