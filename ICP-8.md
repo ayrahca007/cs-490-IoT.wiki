@@ -2,16 +2,13 @@
 For the ICP 8, we had to work with Node-red. The lecture explored some of the important nodes in node-red like switch node, change node, RBE node and Range node. We had to work with those for the ICP.
 
 # Requirements
-*Node Red
+* Node-Red
 
 # Process
 
 ## Change Node
 The change node allows user to change a message payload or add new properties on the existing ones. To demonstrate this, like the lecture, we inserted an inject node with msg,payload hello. Then we inserted a switch node where the rule was to set msg.payload to "this is not being analyzed". Finally, we connect the change node with a debug node.
 ![](https://github.com/ayrahca007/cs-490-IoT/blob/master/Change%20Node.PNG)
-## File Node
-
-## HTTP Input Output
 
 ## Switch Node
 For the switch node, we made a random number generator in node-red as shown in the lecture. For the random number Generator, we first inserted an inject node which would provide the time stamp. The inject node was then connected to a function node where we wrote a code for random number generation. The function node would then be connected to a switch node which would have 3 options, less than 49, equals to 50 and greater than 50. This would lead to 3 different debug nodes.
