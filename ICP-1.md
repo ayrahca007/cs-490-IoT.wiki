@@ -1,6 +1,12 @@
 # Introduction
 The goal of the first ICP was to build a spaceship interface/Fire alarm.
 
+# Team Members
+## Anshit Saxena
+## Jarar Bangash
+## Sushant Acharya
+## Emmanuel Lagamon
+
 # Requirements
 This ICP required us to have the following things
 * Arduino
