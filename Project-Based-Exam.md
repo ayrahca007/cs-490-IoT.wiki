@@ -25,14 +25,15 @@ Communicating the sensor data to Adafruit and MIT app inventor app on a mobile d
 ### MIT App Inventor
 This is used to make the companion app for the project. With the app inventor, we can make utilization of various data provided by the sensor and display it on our app in the smartphone.
 
-### Adafruit
+### Adafruit Dashboard
+The Adafruit Dasshboard allows you to visualize data that we received from various Arduino sensors through the Raspberry Pi. 
 
 
 ### Process
 For the project we first started on the circuit. The circuit portion was easy as it consisted of the things we did in the previous ICPs. We started with interfacing the Raspberry Pi and Arduino. Then we connected the various sensors(temperature, humidity) and Bluetooth module with the Arduino. With everything set up, we simultaneously started working on the code for Arduino, MIT app inventor and Adafruit. With everything set up, we uploaded the code to Arduino. We were able to see the outputs in the serial monitor. We pulled the data from serial monitor to the Raspberry Pi and then visualized it in the Adafruit. Simultaneously, we were able to connect with the Bluetooth module using our MIT companion app and see the data from the sensors in the smartphone.    
 
 ### Challenges faced
-The project had its fair share of problems and issues that we had to deal with. The main problem we faced was unable to work together. That would have made things easier. In addition to that we all lacked all the hardware requirements and the complete set of equipments were divided among the various members. The Bluetooth and WiFi module were giving us issues all along. We decided to ditch the WiFi module altogether and integrate Arduino with raspberry pi as a work around. 
+The project had its fair share of problems and issues that we had to deal with. The main problem we faced was unable to work together. That would have made things easier. In addition to that we all lacked all the hardware requirements and the complete set of equipment were divided among the various members. The Bluetooth and WiFi module were giving us issues all along. We decided to ditch the WiFi module altogether and integrate Arduino with raspberry pi as a work around. 
 The coding portion was relatively easier with just minor issues setting us back. We made use of various online resource to solve it. 
 
 ### Conclusion
