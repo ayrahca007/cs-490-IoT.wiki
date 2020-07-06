@@ -1,8 +1,8 @@
-### Objectives
+## Objectives
 
-**Adafruit Visualization of the IoT sensors for professional Looks**
+Adafruit Visualization of the IoT sensors for professional Looks**
 
-* Team Members
+### Team Members
 * Jarar Bangash
 * Emmanuel Lagamon
 * Sushant Acharya
