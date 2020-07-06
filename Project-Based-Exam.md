@@ -19,4 +19,17 @@ Communicating the sensor data to thingspeak, adafruit and MIT app inventor app o
 
 **MQ-7 Sensor**: This allows us to measure and record changes in carbon monoxide (CO) at concentrations from 10 to 10,000 ppm. Due to this, we can be alerted of high levels of CO in the atmosphere. It consumes less than 150mA at 5 V.
 
+### Modules
+**HC-05 Module**: This allows our Arduino to communicate with a smartphone using Bluetooth. Its range is about 100 meters. It consumes 30mA at 5V.
+
+### MIT App Inventor
+This is used to make the companion app for the project. With the app inventor, we can make utilization of various data provided by the sensor and display it on our app in the smartphone.
+
+### Adafruit
+
+
+
+
+
+
 
