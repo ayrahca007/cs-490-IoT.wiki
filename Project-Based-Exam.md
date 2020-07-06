@@ -1,4 +1,4 @@
-## Objectives
+### Objectives
 
 Adafruit Visualization of the IoT sensors for professional Looks**
 
@@ -26,6 +26,10 @@ Communicating the sensor data to thingspeak, adafruit and MIT app inventor app o
 This is used to make the companion app for the project. With the app inventor, we can make utilization of various data provided by the sensor and display it on our app in the smartphone.
 
 ### Adafruit
+
+
+### Process
+For the project we first started on the circuit. The circuit portion was easy as it consisted of the things we did in the previous ICPs. We started with interfacing the Raspberry Pi and Arduino. Then we connected the various sensors(temperature, humidity) and bluetooth module with the arduino. With everything set up, we simultaneously started working on the code for arduino, MIT app inventor and Adafruit. With everything set up, we uploaded the code to arduino. We were able to see the outputs in the serial monitor. We pulled the data from serial monitor to the Raspberry Pi and then visualized it in the adafruit. Simultaneously, we were able to connect with the bluetooth module using our MIT companion app and see the data from the sensors in the smartphone.    
 
 
 
