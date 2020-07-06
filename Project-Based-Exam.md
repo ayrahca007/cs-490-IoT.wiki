@@ -1,6 +1,6 @@
 ### Objectives
 
-Adafruit Visualization of the IoT sensors for professional Looks**
+Adafruit Visualization of the IoT sensors for professional looks
 
 ### Team Members
 * Jarar Bangash
