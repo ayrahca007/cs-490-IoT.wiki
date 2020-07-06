@@ -28,6 +28,8 @@ This is used to make the companion app for the project. With the app inventor, w
 ### Adafruit Dashboard
 The Adafruit Dasshboard allows you to visualize data that we received from various Arduino sensors through the Raspberry Pi. 
 
+### Screenshots
+![](https://drive.google.com/file/d/1X9CtiH1v0aE7Ydtv3S1-oT4S2p0by5nC/view?usp=sharing)
 
 ### Process
 For the project we first started on the circuit. The circuit portion was easy as it consisted of the things we did in the previous ICPs. We started with interfacing the Raspberry Pi and Arduino. Then we connected the various sensors(temperature, humidity) and Bluetooth module with the Arduino. With everything set up, we simultaneously started working on the code for Arduino, MIT app inventor and Adafruit. With everything set up, we uploaded the code to Arduino. We were able to see the outputs in the serial monitor. We pulled the data from serial monitor to the Raspberry Pi and then visualized it in the Adafruit. Simultaneously, we were able to connect with the Bluetooth module using our MIT companion app and see the data from the sensors in the smartphone.    
