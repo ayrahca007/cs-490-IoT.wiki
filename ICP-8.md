@@ -1,6 +1,12 @@
 # Introduction
 For the ICP 8, we had to work with Node-red. The lecture explored some of the important nodes in node-red like switch node, change node, RBE node and Range node. We had to work with those for the ICP.
 
+# Team Members
+### Anshit Saxena
+### Jarar Bangash
+### Sushant Acharya
+### Emmanuel Lagamon
+
 # Requirements
 * Node-Red
 
