@@ -3,10 +3,20 @@
 Adafruit Visualization of the IoT sensors for professional looks
 
 ## Team Members
-* Jarar Bangash
-* Emmanuel Lagamon
-* Sushant Acharya
-* Anshit Saxena
+* [Jarar Bangash](https://github.com/Jarar14/IoT-Robotics-CS490)
+* [Emmanuel Lagamon](https://github.com/Exl111/ECE5590)
+* [Sushant Acharya](https://github.com/ayrahca007/cs-490-IoT)
+* [Anshit Saxena](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020)
+
+
+## Roles and Responsibilities
+| Team members | Responsibilities |
+| ------------ | -------------- |
+| Jarar Bangash | Communicating with thingspeak and helping out with the communication with adafruit |
+| Emmanuel Lagamon | Communicating with adafruit using raspberry pi and visualization | 
+| Sushant Acharya | Helping out with Thingspeak and adafruit and making the report |
+| Anshit Saxena | Scripting, MIT App Inventor, and making the report |
+
 
 ## Tasks
 
@@ -53,23 +63,8 @@ In addition to that we all lacked all the hardware requirements and the complete
 The coding portion was relatively easier with just minor issues setting us back. We made use of various online resources to solve it.
 
 ## Video Links
+https://drive.google.com/file/d/1hi-E7rB5Nt01-ImkKPyupTbnz3UwLW0D/view?usp=sharing
 
-Video for MIT app - https://drive.google.com/file/d/10gXDbgDqeh1HtwKM735snf0mC1iFIgVC/view?usp=sharing
-
-Video for adafruit visualization - 
-
-##Video 1
-https://drive.google.com/file/d/198v6cB1NW0H4_vGpzfDihfNQ2co5koV4/view?usp=sharing
-
-##Video 2 
-https://drive.google.com/file/d/19GrTJ3CWY4vOrqutjOMujBxUjivtzeU6/view?usp=sharing
-
-##Video 3
-https://drive.google.com/file/d/19LhYwRS3Z1UX-Lw67kxXk5oVwjF7Ow-S/view?usp=sharing
-
-
-Video for thingspeak visualization - 
-https://drive.google.com/file/d/1EyuWs8hx16WfYh5m8WuiYh2SUqKtCgc5/view?usp=sharing
 
 
 
