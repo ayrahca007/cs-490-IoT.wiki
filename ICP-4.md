@@ -4,7 +4,11 @@
 This project delved into a Arduino-integrated Raspberry Pi project, with a light sensor connected to the Arduino with it's readings then transmitted to the Raspberry Pi. The Pi then uses the Twitter API on Python to upload the sensor data to Twitter. An additional program allows us to upload images to Twitter as well.
 
 The related code is available on this Github repository (Arduino Twitterbot), with comments to illustrate the function of each section
-## Team: Jarar, Sushant, Anshit, Emmanuel
+## Team Members
+* [Jarar Bangash](https://github.com/Jarar14/IoT-Robotics-CS490)
+* [Emmanuel Lagamon](https://github.com/Exl111/ECE5590)
+* [Sushant Acharya](https://github.com/ayrahca007/cs-490-IoT)
+* [Anshit Saxena](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020)
 ## Equipment:
 * Arduino Uno R3
 * Raspberry Pi
