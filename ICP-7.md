@@ -2,10 +2,10 @@
 We were tasked with controlling a stop light (made of LEDs) using the Node Red dashboard.
 
 # Team Members
-### Anshit Saxena
-### Jarar Bangash
-### Sushant Acharya
-### Emmanuel Lagamon
+* [Jarar Bangash](https://github.com/Jarar14/IoT-Robotics-CS490)
+* [Emmanuel Lagamon](https://github.com/Exl111/ECE5590)
+* [Sushant Acharya](https://github.com/ayrahca007/cs-490-IoT)
+* [Anshit Saxena](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020)
 
 
 # Set-Up Picture
